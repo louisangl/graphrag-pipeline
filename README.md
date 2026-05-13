@@ -86,7 +86,7 @@ Le passage à une **boucle itérative de récupération** (*Iterative Retrieval 
 
 ---
 
-## 🛑 Les Défis Techniques et Leçons Apprises (Post-Mortem)
+## 🛑 Les Défis Techniques et Leçons Apprises 
 
 * **Industrialisation (Neo4j vers Apache AGE) :** Si Neo4j a permis une itération rapide en local, le basculement vers **Apache AGE** sur PostgreSQL a été nécessaire pour les besoins de pré-production. Cela a impliqué de redévelopper la couche d'abstraction des requêtes et d'optimiser les performances sur une extension plus jeune mais plus intégrée à la stack SQL souveraine.
 * **Maîtrise du Tool-Augmented Retrieval :** L'implémentation du pipeline ReAct a montré l'enjeu crucial de la latence. Le défi a été de limiter les appels inutiles au LLM tout en conservant la capacité de l'orchestrateur à explorer le graphe en profondeur.
