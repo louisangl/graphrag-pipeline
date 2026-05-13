@@ -1,4 +1,4 @@
-# 🕸️ Enterprise GraphRAG : Architecture & R&D Case Study
+# 🕸️ GraphRAG : Architecture & R&D Case Study
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Neo4j](https://img.shields.io/badge/Neo4j-018bff?style=for-the-badge&logo=neo4j&logoColor=white)
@@ -24,7 +24,7 @@ Le système a été conçu pour ingérer et réconcilier un corpus d'entreprise 
 
 ---
 
-## 🏗️ Architecture & Flux de Données
+## Architecture & Flux de Données
 
 Le schéma ci-dessous illustre le flux exact, de la requête utilisateur à la génération augmentée :
 
@@ -73,7 +73,7 @@ Chaque réponse est soumise à un pipeline de scoring automatisé (LLM-as-a-judg
 
 ---
 
-## 🔬 Axe R&D et Use Cases
+## Axe R&D et Use Cases
 
 ### 1. Ingestion et Extraction Sémantique
 Le découpage classique par tokens détruit les relations logiques dans les documents procéduraux. J'ai développé des `parsers` et des algorithmes de `chunking` capables d'extraire les entités et les prédicats lors de l'ingestion pour peupler simultanément la base vectorielle et le graphe de connaissances.
