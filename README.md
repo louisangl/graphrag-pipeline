@@ -1,4 +1,4 @@
-# 🕸️ Enterprise GraphRAG : Architecture & R&D Case Study
+# 🕸️ GraphRAG : Architecture & R&D Case Study
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Neo4j](https://img.shields.io/badge/Neo4j-018bff?style=for-the-badge&logo=neo4j&logoColor=white)
@@ -28,7 +28,7 @@ Le système a été conçu pour ingérer et réconcilier un corpus d'entreprise 
 
 ---
 
-## 🏗️ Structure Globale de l'Architecture (Mockup)
+## Structure Globale de l'Architecture (Mockup)
 
 Le projet a été architecturé de manière modulaire, séparant l'ingestion, le stockage, le raisonnement et l'évaluation :
 
@@ -49,9 +49,11 @@ graph-rag-core/
 │   └── core/             # Agents autonomes (Chain-of-Thought, ReAct)
 ├── evaluation/           # Pipeline de benchmarking (Latence, Précision)
 └── interface/            # Points d'entrée API et UI de test
+```
 
+---
 
-## 🔬 Axe R&D et Use Cases
+## Axe R&D et Use Cases
 
 ### 1. Ingestion et Extraction Sémantique
 Le découpage classique par tokens détruit les relations logiques dans les documents procéduraux (marchés, maintenance). J'ai développé des `parsers` et des algorithmes capables d'extraire les entités et relations lors de l'ingestion pour peupler simultanément la base vectorielle et la base graphe.
