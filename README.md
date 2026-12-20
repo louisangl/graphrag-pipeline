@@ -61,9 +61,9 @@ Chaque réponse est soumise à un pipeline de scoring automatisé (LLM-as-a-judg
 
 | Métrique | RAG Vectoriel (Baseline) | GraphRAG (Final) | Impact |
 | :--- | :---: | :---: | :---: |
-| **Précision (Correctness)** | 55% | **80%** | **+25%** |
-| **Faithfulness** (Grounding) | 62% | **88%** | **+26%** |
-| **Context Recall** | 48% | **75%** | **+27%** |
+| **Précision (Correctness)** | 55% | **80%** | **+25 pts** |
+| **Faithfulness** (Grounding) | 62% | **88%** | **+26 pts** |
+| **Context Recall** | 48% | **75%** | **+27 pts** |
 | **Latence Moyenne** | 2.2s | **10.5s** | *Trade-off R&D* |
 
 **Métriques clés détaillées :**
